@@ -1,0 +1,14 @@
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.csproj.AssemblyReference.cache
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.Login.resources
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.Properties.Resources.resources
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.csproj.GenerateResource.cache
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.csproj.CoreCompileInputs.cache
+C:\Users\local_admin\source\repos\Florist\Florist\bin\Debug\Florist.exe.config
+C:\Users\local_admin\source\repos\Florist\Florist\bin\Debug\Florist.exe
+C:\Users\local_admin\source\repos\Florist\Florist\bin\Debug\Florist.pdb
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.Products.resources
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.exe
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.pdb
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.Order.resources
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.newProduct.resources
+C:\Users\local_admin\source\repos\Florist\Florist\obj\Debug\Florist.ZAK.resources
